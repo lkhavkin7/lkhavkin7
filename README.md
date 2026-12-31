@@ -1,15 +1,16 @@
 # Hi, I'm Leo Khavkin
 
-Data Science grad (Wentworth '26) building data pipelines and backend systems. Consultant & Developer at Eustace Consulting (Salesforce).
+Data Science grad (Wentworth '26) who turns messy data into dashboards, analysis and reliable pipelines. Consultant and Developer at Eustace Consulting (Salesforce).
 
-**Stack:** Python · SQL · PostgreSQL · AWS (Lambda, RDS, VPC) · Terraform · GitHub Actions · Docker · FastAPI · Salesforce
+**Analysis:** SQL · Python (pandas) · Power BI (DAX) · statistics
 
-**Learning now:** production backend design, by rebuilding FeedForge (queues, RAG, observability)
+**Engineering:** PostgreSQL · AWS (Lambda, RDS, VPC) · Terraform · Docker · GitHub Actions · FastAPI
 
 ### Featured projects
 
-- [Health Crises Market Volatility](link): senior capstone. Four models on 14 years of health and market data; found that health signals detect regime shifts but don't predict volatility.
-- [Economic_Data](link): FRED → PostgreSQL ETL pipeline with an MCP server for AI assistants and a Streamlit dashboard. AWS stack built with Terraform, tested and deployed through GitHub Actions, with CloudWatch alarms.
-- [FeedForge](link): full-stack news aggregation + AI assistant with a STRIDE threat model.
+- [Massachusetts Hospital Readmissions](https://github.com/lkhavkin7/ma-hospital-readmissions): which condition should hospitals target to reduce Medicare readmission penalties? Four public datasets, statistical tests and a Power BI dashboard point to pneumonia.
+- [Economic Data Pipeline](https://github.com/lkhavkin7/Economic_Data): loads FRED data into PostgreSQL, with a Streamlit dashboard and an MCP server for AI assistants. AWS stack built with Terraform and deployed through GitHub Actions.
+- [Health Crises and Market Volatility](https://github.com/lkhavkin7/health-market-volatility): senior capstone. Four models on 730 weeks of data found that health signals don't predict market volatility.
+- [FeedForge](https://github.com/lkhavkin7/FeedForge): full-stack news app with an AI assistant, designed from a STRIDE threat model.
 
-[LinkedIn](link)
+[LinkedIn](https://www.linkedin.com/in/leo-khavkin-ml-ai)
